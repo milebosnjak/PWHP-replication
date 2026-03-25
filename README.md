@@ -4,7 +4,17 @@ This repository reproduces the empirical illustration in:
 
 Bošnjak (2026),  
 *Precision-weighted estimation for heterogeneous panels with endogeneity and cross-sectional dependence*
+---
 
+## Citation
+
+If you use this replication package, please cite:
+
+Bošnjak, M. (2026).  
+*Precision-weighted estimation for heterogeneous panels with endogeneity and cross-sectional dependence*.  
+
+Replication code available at:  
+https://github.com/milebosnjak/PWHP-replication
 ---
 
 ## Overview
