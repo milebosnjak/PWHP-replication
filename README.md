@@ -17,6 +17,9 @@ Replication code available at:
 https://github.com/milebosnjak/PWHP-replication
 ---
 
+
+Preprint available at:  
+https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6470058
 ## Overview
 
 This replication package provides the data and code required to reproduce:
